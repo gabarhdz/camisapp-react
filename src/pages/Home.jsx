@@ -1,6 +1,8 @@
+import Header from '../components/Header.jsx'
 const Home = ({ setCurrentView }) => {
     return (
         <div className="auth-container">
+            <Header />
             <div className="card">
                 <h1 className="card-title">Luodingo</h1>
                 <p style={{ textAlign: 'center', color: '#ec4899', marginBottom: '2rem' }}>
