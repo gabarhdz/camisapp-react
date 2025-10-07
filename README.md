@@ -1,12 +1,63 @@
-# React + Vite
+# Language Learning Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React-based language learning application that allows users to create, view, and manage lessons. The application is structured with a clear separation of components and pages, making it easy to navigate and extend.
 
-Currently, two official plugins are available:
+## Project Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```
+language-learning-react
+├── public
+│   └── index.html          # Main HTML file for the application
+├── src
+│   ├── components          # Contains reusable components
+│   │   └── LessonForm.jsx  # Form for creating or updating lessons
+│   ├── pages               # Contains different pages of the application
+│   │   ├── HomePage.jsx    # Landing page of the application
+│   │   ├── LessonsPage.jsx  # Page to display and manage lessons
+│   │   └── AboutPage.jsx    # Page with information about the application
+│   ├── App.jsx             # Main application component with routing
+│   ├── index.jsx           # Entry point for the React application
+│   └── styles              # Contains styles for the application
+│       └── main.css        # Main CSS file
+├── package.json            # npm configuration file
+└── README.md               # Documentation for the project
+```
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To get started with the project, follow these steps:
+
+1. **Clone the repository:**
+   ```
+   git clone <repository-url>
+   cd language-learning-react
+   ```
+
+2. **Install dependencies:**
+   ```
+   npm install
+   ```
+
+3. **Run the application:**
+   ```
+   npm start
+   ```
+
+4. **Open your browser:**
+   Navigate to `http://localhost:3000` to view the application.
+
+## Features
+
+- Create, edit, and delete lessons.
+- Responsive design for various screen sizes.
+- Clear navigation between different pages.
+
+## Technologies Used
+
+- React
+- React Router DOM
+- CSS for styling
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a pull request or open an issue for any suggestions or improvements.

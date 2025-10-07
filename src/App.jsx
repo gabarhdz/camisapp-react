@@ -1,19 +1,19 @@
-import { useState } from 'react'
-import Home from './pages/Home.jsx'
+import React from 'react';
+import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
+import HomePage from './pages/HomePage';
+import LessonsPage from './pages/LessonsPage';
+import AboutPage from './pages/AboutPage';
 
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+const App = () => {
+    return (
+        <Router>
+            <Switch>
+                <Route path="/" exact component={HomePage} />
+                <Route path="/lessons" component={LessonsPage} />
+                <Route path="/about" component={AboutPage} />
+            </Switch>
+        </Router>
+    );
+};
 
-function App() {
-  return (
-    <Router>
-      <Routes>
-        <Route path="/" element={<Home />} />
-      </Routes>
-    </Router>
-  )
-}
-
-export default App
+export default App;
